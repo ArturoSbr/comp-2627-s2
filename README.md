@@ -36,7 +36,6 @@ By the end of this course, you will be able to:
 ```text
 .
 ├── .github                  # GitHub Actions autograder configuration (ignore this)
-├── assignments              # Course assignments (published throughout the semester)
 ├── lectures                 # Self-contained lecture notebooks
 │   ├── 01-predictive-modeling.ipynb
 │   ├── 02-ab-testing.ipynb
