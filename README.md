@@ -35,21 +35,21 @@ By the end of this course, you will be able to:
 
 ```text
 .
-├── .github                  # GitHub Actions autograder configuration (ignore this)
-├── lectures                 # Self-contained lecture notebooks
+├── .github     # GitHub Actions configuration (ignore this)
+├── lectures    # Lecture notebooks
 │   ├── 01-predictive-modeling.ipynb
 │   ├── 02-ab-testing.ipynb
 │   ├── 03-matching.ipynb
 │   ├── 04-ivs.ipynb
 │   ├── 05-rdd.ipynb
 │   ├── 06-did.ipynb
-│   └── data                 # Local raw CSV datasets used in lectures
-├── .flake8                  # Linting configuration (ignore this)
-├── .gitignore               # Files ignored by git (ignore this)
-├── environment.yml          # Use this to create your conda environment
-├── grader-requirements.txt  # CI autograder dependencies (ignore this)
+│   └── data    # Datasets used in lectures
+├── .flake8
+├── .gitignore
+├── environment.yml
+├── grader-requirements.txt
 ├── LICENSE
-└── README.md                # Intro to this repo
+└── README.md
 ```
 
 ## Virtual Environment
